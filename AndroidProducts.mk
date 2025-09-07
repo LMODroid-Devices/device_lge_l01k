@@ -6,4 +6,4 @@
 
 
 PRODUCT_MAKEFILES += \
-    $(LOCAL_DIR)/lineage_l01k.mk
+    $(LOCAL_DIR)/lmodroid_l01k.mk
